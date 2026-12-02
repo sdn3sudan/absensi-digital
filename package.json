@@ -1,0 +1,23 @@
+{
+  "name": "absensi-digital",
+  "version": "1.0.0",
+  "description": "Aplikasi Web Absensi Digital Berbasis QR Code dengan UI Glassmorphism Futuristik",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "absensi",
+    "sekolah",
+    "qr-code",
+    "sqlite",
+    "dashboard"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "qrcode": "^1.5.4"
+  }
+}
